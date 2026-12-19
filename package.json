@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
+    "dev:demo": "vite --host --mode demo",
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview"
   },
