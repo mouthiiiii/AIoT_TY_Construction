@@ -6,6 +6,7 @@ import axios from 'axios'
 import type { AxiosAdapter, InternalAxiosRequestConfig } from 'axios'
 import type { EvaluateInput } from '../type/evaluate'
 import { PART_LIST } from '../constants/parts'
+import { installSafeStorage } from './safeStorage'
 
 type Row = (string | number)[]
 type PriceTable = Record<string, Record<string, Row>>
@@ -263,6 +264,7 @@ function handle(path: string, params: any, body: any): any {
 }
 
 if (import.meta.env.VITE_DEMO === 'true') {
+  installSafeStorage() // 作品集 iframe 裡儲存空間被封鎖時改用記憶體版本
   const adapter: AxiosAdapter = async (config: InternalAxiosRequestConfig) => {
     await new Promise((r) => setTimeout(r, 250))
     const url = `${config.baseURL || ''}${config.url || ''}`
