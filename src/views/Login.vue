@@ -206,6 +206,9 @@ const login = async () => {
                             font-size: 18px;
                             font-weight: 400;
                             border: none;
+                            background: transparent;
+                            color: inherit;
+                            min-width: 0;
 
                             &::placeholder {
                                 font-family: Noto Sans TC;
