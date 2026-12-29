@@ -91,6 +91,7 @@ const login = async () => {
         .bg-top {
             background: var(--brand-05);
             border-radius: 0 0 50px 0;
+            min-width: 523px;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -104,6 +105,7 @@ const login = async () => {
                 font-size: 40px;
                 font-weight: 700;
                 line-height: 1.35;
+                white-space: nowrap;
                 color: var(--neutral-00);
             }
         }
