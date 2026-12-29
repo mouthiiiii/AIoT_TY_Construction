@@ -1,0 +1,7 @@
+<svg width="180" height="140" viewBox="0 0 180 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="30" y="70" width="26" height="50" rx="2" fill="#7CCBF5"><animate attributeName="height" values="0;0;50;50;0" keyTimes="0;0.01;0.30;0.9;1" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="120;120;70;70;120" keyTimes="0;0.01;0.30;0.9;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="60" y="36" width="30" height="84" rx="2" fill="#0084D1"><animate attributeName="height" values="0;0;84;84;0" keyTimes="0;0.11;0.40;0.9;1" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="120;120;36;36;120" keyTimes="0;0.11;0.40;0.9;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="94" y="56" width="26" height="64" rx="2" fill="#00BCFF"><animate attributeName="height" values="0;0;64;64;0" keyTimes="0;0.21;0.50;0.9;1" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="120;120;56;56;120" keyTimes="0;0.21;0.50;0.9;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="124" y="82" width="26" height="38" rx="2" fill="#0264A2"><animate attributeName="height" values="0;0;38;38;0" keyTimes="0;0.31;0.60;0.9;1" dur="2.4s" repeatCount="indefinite"/><animate attributeName="y" values="120;120;82;82;120" keyTimes="0;0.31;0.60;0.9;1" dur="2.4s" repeatCount="indefinite"/></rect>
+<rect x="14" y="120" width="152" height="6" rx="3" fill="#0264A2"/>
+</svg>
